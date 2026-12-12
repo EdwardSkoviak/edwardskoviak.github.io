@@ -1,18 +1,126 @@
----
-layout: default
-title: index
----
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Cole Skoviak · Platform engineer</title>
+  <meta name="description" content="Cole Skoviak is a lead platform engineer at Garmin, based in the Kansas City area.">
+  <link rel="canonical" href="https://cole.skoviak.com/">
+  <meta property="og:title" content="Cole Skoviak">
+  <meta property="og:description" content="Lead platform engineer at Garmin. Kansas City area.">
+  <meta property="og:url" content="https://cole.skoviak.com/">
+  <meta property="og:type" content="profile">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%232563eb'/%3E%3Ctext x='32' y='42' font-family='system-ui,sans-serif' font-size='28' font-weight='700' text-anchor='middle' fill='white'%3ECS%3C/text%3E%3C/svg%3E">
+  <link rel="stylesheet" href="/style.css">
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
 
-                    <h1>Welcome to cole.skoviak.com</h1>
+  <header class="site-header">
+    <nav class="wrap nav" aria-label="Sections">
+      <a class="brand" href="/">cole<span>.skoviak</span>.com</a>
+      <ul>
+        <li><a href="#about">About</a></li>
+        <li><a href="#resume">Experience</a></li>
+        <li><a href="#projects">Projects</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
 
-                    <div class="header_box"><h1>Recent blog entries: <span class="more">(<a href='/blog'>More</a>)</span></h1></div>
+  <main id="main">
+    <section class="hero wrap">
+      <div class="monogram" aria-hidden="true">CS</div>
+      <div>
+        <h1>Cole Skoviak</h1>
+        <p class="lede">Lead Platform Engineer at Garmin. I build the platforms, pipelines and automation that help engineering teams build and ship with confidence.</p>
+        <p class="meta">Kansas City area</p>
+        <ul class="links">
+          <li><a class="btn primary" href="#contact">Get in touch</a></li>
+          <li><a class="btn" href="https://www.linkedin.com/pub/cole-skoviak/4a/92b/668/" rel="me noopener">LinkedIn</a></li>
+          <li><a class="btn" href="https://github.com/EdwardSkoviak" rel="me noopener">GitHub</a></li>
+        </ul>
+      </div>
+    </section>
 
-                    <ul class="post">
-                        {% for post in site.posts limit 1 %}
-                        <li>
-                            <h2>{{ post.title }}</h2>
-                            <hr/>
-                            <p>{{ post.excerpt }}<a href="{{ post.url }}">Read more...</a></p> 
-                        </li>
-                        {% endfor %}
-                    </ul>
+    <section id="about" class="wrap section">
+      <h2>About</h2>
+      <p>I'm a software engineer who has spent more than a decade on the infrastructure side of building software: data pipelines, CI/CD, observability, infrastructure as code and, more recently, cloud platforms and the tools engineers use every day. I like work that makes other teams faster, like a deployment pipeline nobody has to think about or a dashboard that shows a problem before it pages anyone.</p>
+      <p>I studied pharmaceutical sciences before switching to computer science, and moved to Kansas City in 2013 to start my career at Cerner.</p>
+    </section>
+
+    <section id="resume" class="wrap section">
+      <h2>Experience</h2>
+      <ol class="timeline">
+        <li>
+          <div class="when">2026 – now</div>
+          <div>
+            <h3>Garmin</h3>
+            <p class="role">Lead Platform Engineer · Olathe, KS</p>
+            <p>My team builds and supports cloud platforms, and I help keep the infrastructure and tools engineers rely on dependable and easy to use.</p>
+            <ul>
+              <li>I improve build-and-release workflows so engineers can test and ship software with fewer manual steps.</li>
+              <li>I help maintain cloud infrastructure and shared services that keep development work dependable.</li>
+              <li>I solve reliability and usability problems in the tools engineers use every day.</li>
+            </ul>
+          </div>
+        </li>
+        <li>
+          <div class="when">2019 – 2026</div>
+          <div>
+            <h3>Rx Savings Solutions</h3>
+            <p class="role">Staff, Lead and Senior Software Engineer · Overland Park, KS</p>
+          </div>
+        </li>
+        <li>
+          <div class="when">2013 – 2019</div>
+          <div>
+            <h3>Cerner</h3>
+            <p class="role">Senior Software Engineer and Software Engineer · Kansas City, MO</p>
+          </div>
+        </li>
+      </ol>
+
+      <h3 class="sub">Education</h3>
+      <ul class="plain">
+        <li><strong>MS, Computer Science</strong>, The University of Alabama</li>
+        <li><strong>BS, Pharmaceutical Sciences</strong>, The University of Toledo</li>
+      </ul>
+
+      <h3 class="sub">Tools I reach for</h3>
+      <ul class="tags">
+        <li>AWS</li><li>Terraform</li><li>CI/CD</li><li>Serverless</li><li>Go</li><li>REST APIs</li><li>Observability</li><li>Kubernetes</li><li>Tekton</li><li>Argo CD</li><li>Helm</li><li>Claude Code</li>
+      </ul>
+    </section>
+
+    <section id="projects" class="wrap section">
+      <h2>Projects</h2>
+      <div class="cards">
+        <article class="card">
+          <h3>AI-driven design in SketchUp</h3>
+          <p>Exploring how far AI can take design work in SketchUp, starting with a detailed model of my house built floor by floor from measurements, photos, and a video walkthrough.</p>
+        </article>
+        <article class="card">
+          <h3>On GitHub</h3>
+          <p>Experiments, forks and older work, including the code for this site.</p>
+          <p><a href="https://github.com/EdwardSkoviak" rel="noopener">github.com/EdwardSkoviak</a></p>
+        </article>
+      </div>
+    </section>
+
+    <section id="contact" class="wrap section">
+      <h2>Contact</h2>
+      <p>The best way to reach me is email or LinkedIn.</p>
+      <ul class="links">
+        <li><a class="btn primary" href="mailto:edward.skoviak@gmail.com">Email me</a></li>
+        <li><a class="btn" href="https://www.linkedin.com/pub/cole-skoviak/4a/92b/668/" rel="me noopener">LinkedIn</a></li>
+        <li><a class="btn" href="https://github.com/EdwardSkoviak" rel="me noopener">GitHub</a></li>
+      </ul>
+    </section>
+  </main>
+
+  <footer class="wrap footer">
+    <p>Cole Skoviak · Kansas City</p>
+  </footer>
+</body>
+</html>
